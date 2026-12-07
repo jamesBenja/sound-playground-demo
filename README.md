@@ -11,3 +11,7 @@ projection-mapping geometry and not a Notch render. Nothing is uploaded; recordi
 - `v0.1.html`: the first version, kept for comparison
 
 Play: open the page, press **Enable sound** (or any pad), and hold the pads; keys 1–4 also work.
+
+## Breakglass Studios demos
+
+`breakglass/` holds the Breakglass Studios phone prototypes (Echo tape echo, Spring reverb), hosted here so live microphone input works on iPhone (the Claude viewer blocks the mic). Open `breakglass/` on GitHub Pages; use headphones with live input.
